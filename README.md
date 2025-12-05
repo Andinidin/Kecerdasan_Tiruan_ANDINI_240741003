@@ -1,0 +1,1 @@
+# Kecerdasan_Tiruan_ANDINI_240741003
